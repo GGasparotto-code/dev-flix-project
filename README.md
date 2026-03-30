@@ -1,4 +1,4 @@
-# dev-flix-project
+# 📺dev-flix-project
 <img width="958" height="433" alt="image" src="https://github.com/user-attachments/assets/cb0f82de-3ced-4ac5-9520-313774b1661d" />
 
 ## 📝Sobre o Projeto
